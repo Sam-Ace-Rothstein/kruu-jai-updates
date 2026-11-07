@@ -1,9 +1,9 @@
 {
-  "version": "0.99.3",
+  "version": "0.99.4",
   "url": "https://kruujai.com/download/Kruu-Jaidee-Mac.dmg",
-  "asset": "https://kruujai.com/download/Kruu-Jai-0.99.3-arm64.zip",
-  "sha256": "da51c79e4735d56b723b06e5e1601d4fc1714dd121f946b77f2ffe439c0792c6",
-  "size": 129625755,
-  "notes": "Security updates",
-  "signature": "EuW4C1fNseYE85KzL4Z3uA+TLvI68mRNXTXEq49s3RtSLVNrLE5sz3S7QV8ApxHqbRTIi/5uw9ejmj4vGeRyCQ=="
+  "asset": "https://kruujai.com/download/Kruu-Jai-0.99.4-arm64.zip",
+  "sha256": "13620adcfaaefb7f9d8b2575d4e31113ee54a7753c1ece4adc6539101dd70c14",
+  "size": 129625835,
+  "notes": "Your Thai opens with Cmd+4",
+  "signature": "RnkOgJv4J8kKHtvEADRhgqhXtPAh60bYj+8/3SNnNjOSoLxOSN9FPuzuD/KSOdVBDaADnFoEgT44apVt4hZXDg=="
 }
