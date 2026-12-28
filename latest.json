@@ -1,11 +1,11 @@
 {
-  "version": "0.99.6",
+  "version": "0.99.7",
   "url": "https://kruujai.com/download/Kruu-Jaidee-Mac.dmg",
-  "asset": "https://kruujai.com/download/Kruu-Jai-0.99.6-arm64.zip",
-  "sha256": "e05a8d27ed86cfc928471a110aeb654fe956e90114549df5d6c6e94999940793",
-  "size": 130535515,
+  "asset": "https://kruujai.com/download/Kruu-Jai-0.99.7-arm64.zip",
+  "sha256": "9350f2195a0839b7f8f5bec43182b0b4035a0801f35d282ab09e3cd8d93a0bbf",
+  "size": 130151817,
   "notes": "The latest version of Kruu Jaidee.",
-  "source": "324a72437b930b90c8f87e34819c49417ad6c74364637b5cb927c36bffe92444",
-  "dmgSize": 130593316,
-  "signature": "Mj6yD99cAvuCs9kaZVuPAk2qZj0uyXsQyRiag+3sMAy9lRsT2GVWiYPzgPLTvopC2TS34hjXx97yy2wkmjfJAQ=="
+  "source": "00780770a55fdd54444c3b13ffb59da9ed05ddd809cc27df87718e6cdfcd289b",
+  "dmgSize": 130235733,
+  "signature": "ODeEsGGu7xRL0BKxf94QmalO4jMYCBGr7xM+eLzbtSDK+EaXbcvvBOSacdtI1xMGgh/w3cdV5Uazx5AcFY0gCg=="
 }
